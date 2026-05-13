@@ -22,15 +22,36 @@ menu.addEventListener("click", toggleMenu);
 
 
 
-// git add .
-// git commit -m "first commit"
+// Getting Started
+// - git init
+// - git add .
+// - git commit -m "my commit essages"
 
-// git remote add <name> <url>
-// name: origin (it could be anything you want)
-// url: the github repository url
-
-// git push -u <name> master
-//
+// Add origin
+// - git remote add <name> <url> // name: origin (it could be anything you want) url: the github repository url
 
 
-// sddd
+// Set upstream : git push --set-upstream origin master
+// Or git push -u <name> <branch-name> or git pull -u <name> <branch-name></branch-name>
+
+// Check branches
+// git branch, git branch -a, git branch  -r
+
+// Create and switch branches
+// git switch -c <branch-name> or git checkout -b <branch-name>
+
+// Switch branches
+// git switch <branch-name> or git checkout <branch-name> 
+
+// Delete a local branch:
+// git branch -d <branch-name>
+
+// Delete a remote branch:
+// git push origin --delete <branch-name></branch-name>
+
+
+// ADVANCED 
+// local branch: devtest
+// tracks remote branch: origin/dev
+
+// git push -u origin devtest:dev
