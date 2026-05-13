@@ -18,3 +18,19 @@ function toggleMenu(event) {
 }
 
 menu.addEventListener("click", toggleMenu);
+
+
+
+
+// git add .
+// git commit -m "first commit"
+
+// git remote add <name> <url>
+// name: origin (it could be anything you want)
+// url: the github repository url
+
+// git push -u <name> master
+//
+
+
+// sddd
