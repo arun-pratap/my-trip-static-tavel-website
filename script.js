@@ -55,3 +55,5 @@ menu.addEventListener("click", toggleMenu);
 // tracks remote branch: origin/dev
 
 // git push -u origin devtest:dev
+
+//  --allow-unrelated-histories
