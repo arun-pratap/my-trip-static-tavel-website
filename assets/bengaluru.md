@@ -1,0 +1,1 @@
+https://unsplash.com/photos/lakshmiramana-swamy-temple-in-mysore-city-in-india-PiqXeHPCRCk

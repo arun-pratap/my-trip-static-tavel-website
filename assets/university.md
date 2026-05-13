@@ -1,0 +1,1 @@
+https://unsplash.com/photos/diversity-students-friends-happiness-concept-8R4eWfdSdTo
